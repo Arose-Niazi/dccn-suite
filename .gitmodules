@@ -4,3 +4,12 @@
 [submodule "subnetter"]
 	path = subnetter
 	url = git@github.com:Arose-Niazi/dccn-subnetter.git
+[submodule "routing"]
+	path = routing
+	url = git@github.com:Arose-Niazi/dccn-routing.git
+[submodule "flow-control"]
+	path = flow-control
+	url = git@github.com:Arose-Niazi/dccn-flow-control.git
+[submodule "protocol-analyzer"]
+	path = protocol-analyzer
+	url = git@github.com:Arose-Niazi/dccn-protocol-analyzer.git

@@ -4,8 +4,8 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DCCN Tools — Data Communication &amp; Computer Networks</title>
-    <meta name="description" content="Free online data communication and computer networks tools with step-by-step solutions. Network Error Detection (CRC, Checksum, Hamming Code) and IP Subnet Calculator (VLSM, FLSM).">
-    <meta name="keywords" content="DCCN, data communication, computer networks, CRC, checksum, hamming code, subnet calculator, VLSM, FLSM, error detection, IP subnetting, network tools">
+    <meta name="description" content="Free online data communication and computer networks tools. Error Detection, IP Subnetting, Routing Algorithms, Flow Control Protocols, and Protocol Analysis with step-by-step visualizations.">
+    <meta name="keywords" content="DCCN, data communication, computer networks, CRC, checksum, hamming code, subnet calculator, VLSM, FLSM, error detection, IP subnetting, routing algorithms, Dijkstra, Bellman-Ford, flow control, Go-Back-N, selective repeat, TCP, OSI model, network tools">
     <meta name="author" content="Arose Niazi">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://dccn.arose-niazi.me/">
@@ -110,7 +110,7 @@
 
     <header>
         <h1>🌐 DCCN Tools</h1>
-        <p>Interactive tools for Data Communication &amp; Computer Networks — error detection, subnetting, and more.</p>
+        <p>Interactive tools for Data Communication &amp; Computer Networks — error detection, subnetting, routing, flow control, and protocol analysis.</p>
         <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
     </header>
 
@@ -139,11 +139,47 @@
                 </div>
                 <div class="tool-arrow">Open calculator →</div>
             </a>
+
+            <a href="./routing/" class="tool-card">
+                <div class="tool-icon">🗺️</div>
+                <h2>Routing Algorithm Visualizer</h2>
+                <p>Build network topologies and visualize shortest path algorithms step by step. Interactive graph with animated pathfinding.</p>
+                <div class="tool-methods">
+                    <span class="method-tag">Dijkstra</span>
+                    <span class="method-tag">Bellman-Ford</span>
+                    <span class="method-tag">Floyd-Warshall</span>
+                </div>
+                <div class="tool-arrow">Open visualizer →</div>
+            </a>
+
+            <a href="./flow-control/" class="tool-card">
+                <div class="tool-icon">🔄</div>
+                <h2>Flow Control Simulator</h2>
+                <p>Simulate data link layer flow control protocols with animated frame exchange. Configure errors, watch retransmissions and window sliding.</p>
+                <div class="tool-methods">
+                    <span class="method-tag">Stop-and-Wait</span>
+                    <span class="method-tag">Go-Back-N</span>
+                    <span class="method-tag">Selective Repeat</span>
+                </div>
+                <div class="tool-arrow">Open simulator →</div>
+            </a>
+
+            <a href="./protocol-analyzer/" class="tool-card">
+                <div class="tool-icon">📡</div>
+                <h2>Protocol Analyzer</h2>
+                <p>Visualize TCP three-way handshake, sliding window congestion control, and compare OSI vs TCP/IP models with encapsulation animation.</p>
+                <div class="tool-methods">
+                    <span class="method-tag">TCP Handshake</span>
+                    <span class="method-tag">Sliding Window</span>
+                    <span class="method-tag">OSI vs TCP/IP</span>
+                </div>
+                <div class="tool-arrow">Open analyzer →</div>
+            </a>
         </div>
 
         <section class="info-section">
             <h2>Why these tools?</h2>
-            <p>Built for students studying Data Communication &amp; Computer Networks. Every calculation shows the full step-by-step process — understand the concepts, not just the answers.</p>
+            <p>Built for students studying Data Communication &amp; Computer Networks. Every tool shows the full step-by-step process with interactive visualizations — understand the concepts, not just the answers.</p>
         </section>
     </main>
 

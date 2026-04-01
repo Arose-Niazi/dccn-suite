@@ -3,4 +3,7 @@
     <url><loc>https://dccn.arose-niazi.me/</loc><lastmod>2026-04-01</lastmod><priority>1.0</priority></url>
     <url><loc>https://dccn.arose-niazi.me/network/</loc><lastmod>2026-04-01</lastmod><priority>0.9</priority></url>
     <url><loc>https://dccn.arose-niazi.me/subnetter/</loc><lastmod>2026-04-01</lastmod><priority>0.9</priority></url>
+    <url><loc>https://dccn.arose-niazi.me/routing/</loc><lastmod>2026-04-01</lastmod><priority>0.9</priority></url>
+    <url><loc>https://dccn.arose-niazi.me/flow-control/</loc><lastmod>2026-04-01</lastmod><priority>0.9</priority></url>
+    <url><loc>https://dccn.arose-niazi.me/protocol-analyzer/</loc><lastmod>2026-04-01</lastmod><priority>0.9</priority></url>
 </urlset>
